@@ -12,7 +12,7 @@ import os
 LINE = (
     "Don't buy 40 SOL at $261 with the rent money at 3:12 a.m. "
     "— in eleven minutes it is $238, the stop-loss you swore you "
-    "set was never set, and the landlord does not accept "
+    "set never existed, and the landlord does not accept "
     "unrealized gains."
 )
 
